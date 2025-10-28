@@ -1,0 +1,23 @@
+{
+  "name": "addressbook",
+  "version": "0.0.0",
+  "description": "Addressbook API (dockerized) - generated from PDF tutorial",
+  "main": "bin/www",
+  "scripts": {
+    "pm2": "pm2 start processes.json --no-daemon",
+    "start": "node ./bin/www",
+    "test": "jest",
+    "migrate": "node ./bin/migrate.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.10.0",
+    "sequelize": "^6.32.1",
+    "pm2": "^5.2.0"
+  },
+  "devDependencies": {
+    "jest": "^29.6.1"
+  },
+  "author": "",
+  "license": "ISC"
+}

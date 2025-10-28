@@ -1,0 +1,23 @@
+#!/usr/bin/env node
+
+/**
+ * Module dependencies.
+ */
+
+var app = require('../app');
+var debug = require('debug')('addressbook:server');
+var http = require('http');
+
+var port = process.env.PORT || '3000';
+app.set('port', port);
+
+var server = http.createServer(app);
+
+server.listen(port);
+server.on('error', function(error){
+  console.error(error);
+});
+server.on('listening', function(){
+  var addr = server.address();
+  console.log('Listening on ' + addr.port);
+});
